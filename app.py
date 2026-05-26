@@ -86,8 +86,8 @@ fig, ax = plt.subplots()
 
 ax.scatter(X, y, color='red', label='Actual Data')
 
-X_grid = np.arange(min(X), max(X), 0.1)
-X_grid = X_grid.reshape((len(X_grid), 1))
+X_grid = np.arange(X.min(), X.max(), 0.1)
+X_grid = X_grid.reshape(-1, 1)
 
 X_grid_scaled = sc_X.transform(X_grid)
 
